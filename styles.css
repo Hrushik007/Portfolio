@@ -1,0 +1,269 @@
+/************* Basic Resets *************/
+
+h1, h2, h3, h4, p, ul, ol, blockquote {
+	margin: 0;
+	padding: 0;
+}
+
+nav ul, nav ol {
+	list-style-type: none;
+}
+
+a { text-decoration: none; }
+
+img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+* { box-sizing: border-box; }
+
+/************* End Reset *************/
+
+
+/************* VIBRANT COLOR SCHEME *************
+Primary   : #ff4d6d
+Secondary : #fff1c1
+Accent    : #4361ee
+Background: #1b1b3a
+Text      : #111111
+***********************************************/
+
+
+/************* Base Page *************/
+
+body {
+	font-family: Georgia, serif;
+	color: #111111;
+	background: #1b1b3a;
+}
+
+
+/************* Typography *************/
+
+h1, h2, h3, h4, nav {
+	font-family: Arial, sans-serif;
+	font-weight: bold;
+	color: #1b1b3a;
+}
+
+h1 {
+	font-size: 250%;
+	margin-bottom: 1em;
+}
+
+h2 {
+	font-size: 170%;
+	margin-bottom: 1em;
+}
+
+h3 {
+	font-size: 135%;
+	margin-bottom: 1em;
+}
+
+h4 {
+	font-size: 115%;
+	margin-bottom: .5em;
+}
+
+p {
+	line-height: 1.6em;
+	margin-bottom: 1em;
+}
+
+a {
+	color: #ffffff;
+}
+
+a:hover {
+	color: #4dfcff;
+}
+
+.social {
+	font-size: 175%;
+}
+
+.centered {
+	text-align: center;
+}
+
+
+/************* Section Backgrounds *************/
+
+.primary {
+	background: #4dcaff;
+}
+
+.secondary {
+	background: #fff1c1;
+}
+
+
+/************* Header & Navigation *************/
+
+header {
+	padding: 20px;
+}
+
+header .wrapper {
+	display: flex;
+	flex-direction: column-reverse;
+}
+
+.logo-container {
+	display: flex;
+	flex-direction: row-reverse;
+	justify-content: flex-end;
+}
+
+#logo {
+	margin-right: 20px;
+	border-radius: 12px;
+	border: 4px solid #ffffff;
+}
+
+#mainnav {
+	margin-bottom: 20px;
+}
+
+#mainnav ul {
+	display: flex;
+	justify-content: center;
+}
+
+#mainnav ul li a {
+	display: block;
+	color: #4361ee;
+	border-left: 3px solid #43e8ee;
+	padding: 0 20px;
+	font-size: 20px;
+}
+
+#mainnav ul li:first-of-type a {
+	border: none;
+}
+
+
+/************* Work Section *************/
+
+#work {
+	background: #ffffff;
+	padding: 20px;
+}
+
+#work img {
+	width: 100%;
+	margin-bottom: 10px;
+	border-radius: 10px;
+}
+
+.featured,
+.projects {
+	margin-bottom: 40px;
+}
+
+
+/************* About & Contact *************/
+
+#about-contact {
+	padding: 20px;
+}
+
+#about-contact img {
+	margin-bottom: 10px;
+	border-radius: 50%;
+	border: 5px solid #ff4d4d;
+}
+
+
+/************* Footer *************/
+
+footer {
+	padding: 20px;
+	margin-bottom: 600px;
+	color: #ffffff;
+	background: #ffffff;
+}
+
+
+/************* Responsive Layout *************/
+
+@media only screen and (min-width: 650px) {
+
+	#work {
+		padding: 20px 10px;
+	}
+
+	#work article, h2 {
+		padding: 0 10px;
+	}
+
+	.projects {
+		display: flex;
+		flex-wrap: wrap;
+	}
+
+	.projects article {
+		width: 50%;
+	}
+
+	#about-contact {
+		padding: 0;
+	}
+
+	#about-contact .wrapper {
+		display: flex;
+		flex-wrap: wrap;
+		padding: 20px 10px;
+	}
+
+	#about-contact .profile-photo {
+		flex: 1;
+		padding: 0 10px;
+	}
+
+	#about-contact article:first-of-type {
+		flex: 2;
+	}
+
+	#about-contact article:last-of-type {
+		flex-basis: 100%;
+	}
+}
+
+@media only screen and (min-width: 768px) {
+
+	.featured {
+		display: flex;
+	}
+
+	.featured article {
+		flex: 1;
+	}
+
+	#about-contact .wrapper {
+		flex-wrap: nowrap;
+	}
+
+	#about-contact article:last-of-type {
+		flex: 2;
+	}
+}
+
+@media only screen and (min-width: 1040px) {
+
+	.wrapper {
+		width: 1020px;
+		margin: auto;
+	}
+
+	header .wrapper {
+		padding: 0 10px;
+	}
+
+	.projects article {
+		width: 25%;
+	}
+}
